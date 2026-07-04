@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite Database files (generated at runtime)
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Pytest cache and test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor / OS metadata
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
